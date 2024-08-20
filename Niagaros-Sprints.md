@@ -10,7 +10,7 @@
 * Sprint 6 (OnTheMarket.com)
 * Sprint 7 (Immobilienscout24.de)
 * Sprint 8 (Idealista.com)
-* Sprint 9 (Seloger)
+* Sprint 9 (Seloger.com)
 * Sprint 10 (Homegate.ch/en)
 
 </details>

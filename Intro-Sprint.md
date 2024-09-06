@@ -5,7 +5,7 @@
 * Understand the [Wiki](https://github.com/niagaros/repo/wiki)
 * Understand the [Sprints](https://github.com/niagaros/repo/wiki/Niagaros-Sprints)
 * Follow intro courses AWS. [AWS Cloud Practitioner Essentials (4 hours)](https://explore.skillbuilder.aws/learn/course/external/view/elearning/134/aws-cloud-practitioner-essentials)and [AWS Technical Essentials (4 hours)](https://explore.skillbuilder.aws/learn/course/external/view/elearning/1851/aws-technical-essentials?saa=sec&sec=prep)
-* Understand [Niagaros.com](Niagaros.com)
+* Understand www.niagaros.com
 
 Other subjects to understand:
 * [Domain Driven Design (DDD)](https://en.wikipedia.org/wiki/Domain-driven_design)

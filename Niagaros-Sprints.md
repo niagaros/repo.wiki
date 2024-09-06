@@ -2,6 +2,7 @@
 <summary>Sprints 1 to 10</summary>
 
 * [Scrum guide](https://scrumguides.org/scrum-guide.html)
+* Intro sprint (Niagaros / Domits.com)
 * Sprint 1 (Funda.nl)
 * Sprint 2 (Treehouse.nl/ Pararius.nl)
 * Sprint 3 (HousingAnywhere.com/Kamernetnl)

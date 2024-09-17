@@ -4,10 +4,11 @@
 
 - [1. Introduction](#Introduction)
 - [2. Privacy](#Privacy)
-- [3. Protection](#Testing)	
-- [4. Results](Results)	
-- [5. Conclusion](Conclusion)	
-- [6. Sources](Sources)	
+- [3. Protection](#Testing)
+- [4. Tools](#Tools)		
+- [5. Results](#Results)	
+- [6. Conclusion](#Conclusion)	
+- [7. Sources](#Sources)	
 
 # 1. Introduction
 
@@ -56,3 +57,37 @@ To make sure you hack safe and protect your own system it is recommended to use 
 When you have installed one of these VirtualMachines you will now need to install Kali Linux.
 
 Step by step on how to install: https://phoenixnap.com/kb/how-to-install-kali-linux-on-virtualbox
+
+# 4. Tools
+In this section we will be looking at the tools used for testing.
+
+## 4.1 AI 
+
+Use Case: Assists in generating test cases, identifying potential security flaws in code, and providing solutions for securing application vulnerabilities.
+
+Pros: Speedy code review and recommendations based on AI insights. Offers quick generation of test scripts and attack vectors based on contextual information.
+
+Limitations: Requires human oversight to validate its suggestions and ensure they’re applicable in a specific context.
+
+Link: [OpenAI](https://openai.com/)
+
+## 4.2 Burp Suite
+
+Burp Suite is one of the most popular tools for security testing, especially for web applications. It is designed to find and exploit vulnerabilities in real-time.
+
+Use Case: Burp Suite intercepts traffic between the browser and server, allowing ethical hackers to modify requests, analyze security flaws, and detect issues like SQL injection or Cross-Site Scripting (XSS).
+
+Key Features:
+Proxy: Intercepts and inspects HTTP/S traffic.
+Scanner: Automatically identifies vulnerabilities.
+Intruder: Allows for automated fuzzing and testing of web forms.
+Repeater: Modifies and resends requests to observe responses.
+
+Limitations: The community edition lacks automated scanning features found in the Pro version.
+
+Link: [Burp Suite](https://portswigger.net/burp/releases/professional-community-2024-7-6?requestededition=community&requestedplatform=)
+
+## 4.3 Nmap
+
+## 4.4 Zap
+

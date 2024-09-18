@@ -77,10 +77,10 @@ Burp Suite is one of the most popular tools for security testing, especially for
 
 Use Case: Burp Suite intercepts traffic between the browser and server, allowing ethical hackers to modify requests, analyze security flaws, and detect issues like SQL injection or Cross-Site Scripting (XSS).
 
-Key Features:
-Proxy: Intercepts and inspects HTTP/S traffic.
-Scanner: Automatically identifies vulnerabilities.
-Intruder: Allows for automated fuzzing and testing of web forms.
+Key Features:\
+Proxy: Intercepts and inspects HTTP/S traffic.\
+Scanner: Automatically identifies vulnerabilities.\
+Intruder: Allows for automated fuzzing and testing of web forms.\
 Repeater: Modifies and resends requests to observe responses.
 
 Limitations: The community edition lacks automated scanning features found in the Pro version.
@@ -89,5 +89,33 @@ Link: [Burp Suite](https://portswigger.net/burp/releases/professional-community-
 
 ## 4.3 Nmap
 
-## 4.4 Zap
 
+
+## 4.4 OWASP Testing Tools
+The OWASP (Open Web Application Security Project) provides a suite of tools that can be used to test for the most critical vulnerabilities in web applications. Let’s cover a few of their tools:
+
+### 4.4.1 OWASP ZAP (Zed Attack Proxy)
+
+Use Case: ZAP is a free, open-source tool for finding vulnerabilities in web applications. It’s useful for both beginners and experienced pen testers.\
+
+Key Features:\
+Proxy Server: Acts as a proxy to intercept web traffic.\
+Automated Scanning: ZAP scans applications for known vulnerabilities like SQL injection and XSS.\
+Spidering: Automatically crawls a web app to find every page and hidden resource.\
+Fuzzer: Can fuzz web form inputs for vulnerabilities.
+
+Limitations: While powerful, ZAP's scans can sometimes generate false positives that require manual analysis.
+
+Link: [OWASP ZAP](https://www.zaproxy.org/)
+
+### 4.4.2 OWASP Dependency-Check
+
+Use Case: A tool that identifies vulnerabilities in third-party libraries and dependencies.
+
+Key Features:\
+Automated Scanning: Scans projects for known vulnerabilities in libraries used within your code (like CVE vulnerabilities).\
+Multiple Formats: Supports Java, .NET, Ruby, Python, Node.js, and others.
+
+Limitations: Only looks for known vulnerabilities, so if a library has a zero-day flaw, it won’t catch it.
+
+Link: Dependency-Check

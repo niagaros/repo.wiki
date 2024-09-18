@@ -89,6 +89,14 @@ Link: [Burp Suite](https://portswigger.net/burp/releases/professional-community-
 
 ## 4.3 Nmap
 
+Use Case: A network discovery tool used to identify open ports, services, and systems on a network.
+
+Key Features:\
+Port Scanning: Identifies open ports that can be used for further exploitation.\
+OS Detection: Determines the operating system of remote systems.\
+Scripting Engine: Extends functionality to perform vulnerability detection, including web enumeration and service exploitation.\
+
+Link: [Nmap](https://nmap.org/)
 
 
 ## 4.4 OWASP Testing Tools
@@ -119,3 +127,25 @@ Multiple Formats: Supports Java, .NET, Ruby, Python, Node.js, and others.
 Limitations: Only looks for known vulnerabilities, so if a library has a zero-day flaw, it won’t catch it.
 
 Link: Dependency-Check
+
+## 4.5 Metasploit 
+
+Use Case: A tool used for exploiting vulnerabilities that have already been discovered. You can create payloads and exploit services to gain access to systems.
+
+Key Features:\
+Exploit Database: Includes a wide range of known exploits for various services.\
+Payload Generation: Allows creation of reverse shells, keyloggers, and other payloads.\
+Post-Exploitation: Tools to escalate privileges, gather data, and maintain access.
+
+Link: [Metasploit](https://www.metasploit.com/)
+
+## 4.6 SQLmap
+
+Use Case: An automated tool that identifies and exploits SQL injection vulnerabilities in web applications.
+
+Key Features:\
+Automated SQL Injection: Scans URLs and forms for SQL vulnerabilities and exploits them.\
+Database Extraction: Dumps database contents such as usernames, passwords, and tables.\
+Bypasses WAFs: Contains methods for bypassing web application firewalls.\
+
+Link: [SQLmap](https://sqlmap.org/)

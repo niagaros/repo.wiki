@@ -149,3 +149,38 @@ Database Extraction: Dumps database contents such as usernames, passwords, and t
 Bypasses WAFs: Contains methods for bypassing web application firewalls.\
 
 Link: [SQLmap](https://sqlmap.org/)
+
+
+# 5. Testing
+
+## 5.1 Intercepting HTTP/S traffic 
+
+Tools: Burp Suite\
+In this section will be explained how to gather data from sites by intercepting HTTP/S traffic.
+
+1: Open up Burp Suite\
+![image](https://github.com/user-attachments/assets/b94921c2-ed86-4c54-a47c-8765fd0a0d92)
+
+2: Press next and start up Burp Suite\
+![image](https://github.com/user-attachments/assets/7a4f14f4-1dc1-4e40-9bd5-059a8bb42fe0)
+
+3: Go to the proxy and turn intercept on\
+![image](https://github.com/user-attachments/assets/dcfb290f-3670-48af-b7a7-fe41cb15284b)
+
+4: Open the browser and enter the target url\
+![image](https://github.com/user-attachments/assets/61ead9c3-5b49-4794-a8f1-c80cdd0d8cd4)
+
+5: Look at the intercept and forward\
+
+6: Try browsing around the site to find different interceps\
+
+7: Forward packages\
+
+8: Look at results\
+                
+
+
+
+
+## 5.1.1 Broken access control
+## 5.1.2 Session hijacking

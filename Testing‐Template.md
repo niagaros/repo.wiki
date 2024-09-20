@@ -171,14 +171,15 @@ In this section will be explained how to gather data from sites by intercepting 
 ![image](https://github.com/user-attachments/assets/61ead9c3-5b49-4794-a8f1-c80cdd0d8cd4)
 
 5: Look at the intercept and forward\
+![image](https://github.com/user-attachments/assets/6f7bd5c8-b582-4a76-a609-62f643b4e5d7)
 
 6: Try browsing around the site to find different interceps\
+![image](https://github.com/user-attachments/assets/fd90ca30-ee63-4e69-b902-9bea9d104e5d)
 
-7: Forward packages\
-
-8: Look at results\
+7: Look at results\
+![image](https://github.com/user-attachments/assets/95a946ad-0e8d-4409-beb0-54fd4e05b765)
                 
-
+8: Now that you have intercepted traffic from the website your ready to look for an opening to attack.
 
 
 

@@ -4,11 +4,11 @@ This report presents the results of the testing process conducted for Funda. The
 The testing process includes various methods where we will be focussing on the OWASP TOP10. Any defects or weaknesses identified during testing will be reported on this page. The findings outlined in this report will help guide future improvements and optimizations.
 
 
-Writer: Robin van Dijk
+Writer: ..
 
-Date: [23-9-2024]
+Date: [24-9-2024]
 
-Version:[0.1]
+Version:[0.4]
 ## Process
 - [Tools](#tools)
 - [Testing](#testing)

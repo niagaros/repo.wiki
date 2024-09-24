@@ -65,6 +65,11 @@ Cloudflare:\
 Some subdomains (e.g., cf.funda.nl, transform-image.cf.funda.nl, video.cf.funda.nl) are using Cloudflare (2606:4700:3035::ac43:c098, 104.21.36.111).
 
 
+### Encryption
+[Subject Public Key Info:](https://crt.sh/?spkisha256=c2759f6f2be362ca8c92e9f55ff9adc45c66e6d2b6308019bfe3ecffafa68042)
+            Public Key Algorithm: rsaEncryption
+                RSA Public-Key: (4096 bit)
+
 ### Providers
 
 brand.funda.nl points to Frontify.

@@ -48,7 +48,7 @@ lastmod (Last Modified Date): The last time the page was updated.\
 changefreq (Change Frequency): How often the page’s content is expected to change (e.g., daily, monthly).\
 priority: The priority of the page relative to other pages on the site (between 0.0 and 1.0).
 
-### Security Application 
+### Security Applications
 Akamai EdgeSuite (CDN) Block
 Akamai's infrastructure often includes automated security measures that can block traffic for various reasons, such as:
 
@@ -56,3 +56,16 @@ Suspicious activity: If the system detects unusual patterns, high request rates,
 Geolocation restrictions: The website could be restricted based on your IP address location, meaning certain regions or countries are blocked.\
 IP Blacklisting: Your IP address might be part of a blocklist, either because of prior suspicious activity or part of a general restriction.\
 User-agent Blocking: The browser or application you're using may have a blocked user-agent string.
+
+
+AWS:\
+status.funda.nl is using AWS Elastic Load Balancer (ELB), pointing to aws-elb-002-1424903907.eu-west-1.elb.amazonaws.com. This means part of the infrastructure, like their status page, is hosted on AWS.
+
+Cloudflare:\
+Some subdomains (e.g., cf.funda.nl, transform-image.cf.funda.nl, video.cf.funda.nl) are using Cloudflare (2606:4700:3035::ac43:c098, 104.21.36.111).
+
+
+### Providers
+
+brand.funda.nl points to Frontify.
+jobs.funda.nl uses Recruitee for their job listings.

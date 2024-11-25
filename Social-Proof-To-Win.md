@@ -8,8 +8,8 @@
 
 **People**
 * Cybersecurity talent: <10
-* Talent pools dev/data/sec: <100
-* Talent pools growth/rev/ops: <100
+* Talent pools dev/data/sec: <10
+* Talent pools growth/rev/ops: <10
 
 **Security**
 * Total hours in security: <1.000h

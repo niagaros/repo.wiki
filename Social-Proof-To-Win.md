@@ -20,12 +20,12 @@
 * New Unique Objects Analyzed:
 * New Unique Attack Objects Identified:
 * Attacks Prevented Inline:
--
+
 **Security Cloud**
 * Cloud assets monitored:
--
+
 **Security operations**
 * Security operations enpoints scanned daily: 
--
+
 **Threat intel & Incident response**
 * Incident respons: 24/7/365

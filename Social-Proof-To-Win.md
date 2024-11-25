@@ -25,7 +25,7 @@
 * Cloud assets monitored:
 
 **Security operations**
-* Security operations enpoints scanned daily: 
+* Security operations endpoints scanned daily: 
 
 **Threat intel & Incident response**
 * Incident response: 24/7/365

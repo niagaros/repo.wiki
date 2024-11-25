@@ -21,11 +21,11 @@
 * New Unique Attack Objects Identified:
 * Attacks Prevented Inline:
 -
-Code to cloud
+**Security Cloud**
 * Cloud assets monitored:
 -
-Security operations
+**Security operations**
 * Security operations enpoints scanned daily: 
 -
-Threat intel & Incident response
+**Threat intel & Incident response**
 * Incident respons: 24/7/365

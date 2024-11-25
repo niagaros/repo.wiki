@@ -28,4 +28,4 @@
 * Security operations enpoints scanned daily: 
 
 **Threat intel & Incident response**
-* Incident respons: 24/7/365
+* Incident response: 24/7/365

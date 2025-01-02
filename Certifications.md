@@ -1,4 +1,4 @@
-Cloud 
+Cloud Certifications
 * Cloud Agnostic - Security
 * Amazon Web Services (AWS) - Security
 * Microsoft Azure - Security

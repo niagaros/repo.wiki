@@ -1,8 +1,8 @@
 Cloud 
-* Cloud Agnostic
-* Amazon Web Services (AWS)
-* Microsoft Azure
-* Google Cloud Platform (GCP)
+* Cloud Agnostic - Security
+* Amazon Web Services (AWS) - Security
+* Microsoft Azure - Security
+* Google Cloud Platform (GCP) - Security
 
 
 CompTIA Certifications

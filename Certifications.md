@@ -1,11 +1,18 @@
-1. Beginner Certifications
+Cloud 
+* Cloud Agnostic
+* Amazon Web Services (AWS)
+* Microsoft Azure
+* Google Cloud Platform (GCP)
+
+
+CompTIA Certifications
 * CompTIA A+ 
 * CompTIA Network+
 * CompTIA Linux+
 * CompTIA Security+
 * CCNA
 
-2. Advanced Certifications
+Other Certifications
 * Certified Ethical Hacker (CEH)
 * Certified Information Systems Auditor (CISA)
 * Certified Information Security Manager (CISM)

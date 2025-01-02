@@ -12,7 +12,6 @@
 * GIAC Security Essentials Certification (GSEC)
 * GIAC Penetration Tester (GPEN)
 * GIAC Web Application Penetration Tester (GWAPT)
-* GIAC
 * OSCP (Offensive Security Certified Professional)
-* CREST
+* CREST (Council of Registered Ethical Security Testers)
 * Certified Information Systems Security Professional (CISSP)

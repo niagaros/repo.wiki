@@ -2,7 +2,6 @@
 * Service Organization Control Type 2 (SOC 2)
 * Payment card industry data security standard (PCI DSS)
 * General Data Protection Regulation (GDPR)
-* NIST (National Institute of Standards and Technology)
-* NIST Cybersecurity Framework (CSF)
+* NIST (National Institute of Standards and Technology) Cybersecurity Framework (CSF)
 * Risk Management Framework (RMF)
 * Center for Internet Security (CIS)
